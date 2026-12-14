@@ -32,3 +32,18 @@
 .fm26-app-menu .fm26-grid{margin:12px 0 0}
 .fm26-bottom button{background:none;border:0;font:inherit;text-align:center;font-size:12px;color:#cbd5e1;padding:2px 6px;cursor:pointer}
 .fm26-bottom button span{display:block;font-size:22px}
+
+/* Zeta logo palette 2026-12-14: emerald, cyan blue, red tips, platinum silver, black */
+.fm26{--fm:#00c98a;--fmglow:rgba(0,201,138,.38);background:radial-gradient(900px 520px at 85% -5%,rgba(0,190,255,.20),transparent 60%),radial-gradient(700px 500px at 0% 25%,rgba(0,201,138,.16),transparent 60%),#020608;color:#f4f7fa}
+.fm26-head{border-bottom:1px solid rgba(225,232,240,.28)}
+.fm26-logo{background:linear-gradient(100deg,#e11d2e 0%,#00c98a 28%,#19c8ff 62%,#e6edf5 88%,#e11d2e 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fm26-logo b{color:transparent}
+.fm26-panel,.fm26-app-menu{background:linear-gradient(145deg,rgba(0,201,138,.10),rgba(25,200,255,.08) 55%,rgba(230,237,245,.05)),#050b10;border-color:rgba(25,200,255,.38)}
+.fm26-tile,.fm26-card,.fm26-post{background:#050b10;border-color:rgba(230,237,245,.24)}
+.fm26-tile.on{border-color:#19c8ff;box-shadow:0 0 20px rgba(25,200,255,.35),inset 0 0 0 1px rgba(225,29,46,.55);background:linear-gradient(145deg,rgba(0,201,138,.18),rgba(25,200,255,.16))}
+.fm26-tile span{color:#19c8ff}.fm26-tile small{color:#ff4655}
+.fm26-panel h2{color:#e6edf5}.fm26-row,.fm26-bottom{border-color:rgba(230,237,245,.20)}
+.fm26-ask input{background:#050b10;border-color:rgba(25,200,255,.45)}
+.fm26-ask button{background:linear-gradient(135deg,#00c98a,#19c8ff);color:#02120c;box-shadow:0 0 16px rgba(25,200,255,.35)}
+.fm26-bottom{background:rgba(2,6,8,.97)}.fm26-bottom a.on{color:#00e6a8}
+.fm26-menu-btn{color:#e6edf5}.fm26-story i{border-color:#e11d2e;background:linear-gradient(145deg,rgba(0,201,138,.25),rgba(25,200,255,.25))}
